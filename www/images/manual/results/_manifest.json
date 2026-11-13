@@ -1,0 +1,80 @@
+{
+ "files": {
+  "data": [
+   "Data_Upload_figures__001_Annotation_Sankey.jpg"
+  ],
+  "qc": [
+   "Quality_Control_figures__001_QC_Trimmed.jpg",
+   "Quality_Control_figures__002_QC_Stitched.jpg",
+   "Quality_Control_figures__003_QC_Aligned.jpg",
+   "Quality_Control_figures__004_QC_Saturated.jpg",
+   "Quality_Control_figures__005_QC_AOI_Library_Size_vs_Detected_Features.jpg",
+   "Quality_Control_figures__006_QC_AOI_Spearman_Correlation.jpg",
+   "Quality_Control_figures__007_QC_NegGeoMean_Mm_R_NGS_WTA_v1_0.jpg"
+  ],
+  "segment": [
+   "Segment_Gene_Detection_figures__001_Segment_Gene_Detection.jpg",
+   "Segment_Gene_Detection_figures__002_Gene_Filtering.jpg"
+  ],
+  "norm": [
+   "Normalization_figures__001_Normalization_Q3_vs_Negative_Probes.jpg",
+   "Normalization_figures__002_Normalization_Raw_Counts_Boxplot.jpg",
+   "Normalization_figures__003_Normalization_Q3_Counts_Boxplot.jpg"
+  ],
+  "cluster": [
+   "Clustering_and_UMAP_figures__001_Clustering_UMAP_Group_vs_Segment.jpg",
+   "Clustering_and_UMAP_figures__004_Clustering_t-SNE_Group_vs_Segment.jpg",
+   "Clustering_and_UMAP_figures__007_Clustering_High_CV_Feature_Heatmap.jpg"
+  ],
+  "de": [
+   "Condition_Comparison_figures__001_DE_Volcano_Gut_Epithelium_-_Mesenchyme.jpg",
+   "Condition_Comparison_figures__002_DE_MA_Gut_Epithelium_-_Mesenchyme.jpg",
+   "Condition_Comparison_figures__003_DE_Heatmap_Gut_Epithelium_-_Mesenchyme.jpg"
+  ],
+  "goi": [
+   "Gene_Plots_figures__001_GOI_Violin_Plot.jpg",
+   "Gene_Plots_figures__002_GOI_Scatter_Plot.jpg"
+  ],
+  "overlay": [
+   "Spatial_Images_figures__001_Overlay_mu_dev_E11_004_mu_dev_E11_004_ome_tiff_Segment.jpg",
+   "Spatial_Images_figures__002_Overlay_mu_dev_E11_004_mu_dev_E11_004_ome_tiff_group.jpg",
+   "Spatial_Images_figures__003_Overlay_mu_dev_E11_004_mu_dev_E11_004_ome_tiff_Segment_group.jpg"
+  ],
+  "roi": [
+   "Interactive_ROI_figures__001_ROI_Analysis_QC_Metrics_per_ROI.jpg",
+   "Interactive_ROI_figures__002_ROI_Analysis_Slide_Map_by_Group.jpg",
+   "Interactive_ROI_figures__004_ROI_Analysis_PCA_by_Group.jpg",
+   "Interactive_ROI_figures__007_ROI_Analysis_ROI-type_DE_Volcano.jpg"
+  ],
+  "deconv": [
+   "Cell_Type_Deconvolution_figures__001_Deconvolution_-_Proportions_per_ROI.jpg",
+   "Cell_Type_Deconvolution_figures__002_Deconvolution_-_Proportions_by_group.jpg",
+   "Cell_Type_Deconvolution_figures__003_Deconvolution_-_Mean_proportion_heatmap.jpg",
+   "Cell_Type_Deconvolution_figures__004_Deconvolution_-_Main_cell_type_map.jpg"
+  ],
+  "go": [
+   "GO_Enrichment_figures__001_Gene_Ontology_Barplot_ALL.jpg",
+   "GO_Enrichment_figures__002_Gene_Ontology_Bubble_ALL.jpg",
+   "GO_Enrichment_figures__004_Gene_Ontology_Gene-pathway_Network_ALL.jpg",
+   "GO_Enrichment_figures__012_GO_ALL_-_UpSet_plot_of_shared_genes.jpg"
+  ],
+  "gsea": [
+   "GSEA_figures__001_GSEA_H_GSEA_Plot.jpg",
+   "GSEA_figures__002_GSEA_H_PlotGseaTable.jpg",
+   "GSEA_figures__003_GSEA_H_Bar_Plot.jpg",
+   "GSEA_figures__014_GSEA_MSigDB_H_-_GSEA_ridge_plot.jpg"
+  ],
+  "pathway": [
+   "Pathway_Analysis_figures__001_Pathway_GSEA_Barplot_MSigDB_KEGG.jpg",
+   "Pathway_Analysis_figures__002_Pathway_GSEA_Bubble_MSigDB_KEGG.jpg",
+   "Pathway_Analysis_figures__005_Pathway_ORA_Barplot_MSigDB_KEGG.jpg",
+   "Pathway_Analysis_figures__008_Pathway_ORA_Gene-pathway_Network_MSigDB_KEGG.jpg"
+  ],
+  "activity": [
+   "Pathway_and_TF_Activity_figures__001_Activity_-_Mean_per_group_heatmap.jpg",
+   "Pathway_and_TF_Activity_figures__002_Activity_-_ROI_heatmap.jpg",
+   "Pathway_and_TF_Activity_figures__003_Activity_-_Top_activities_by_group.jpg"
+  ]
+ },
+ "missing": []
+}
