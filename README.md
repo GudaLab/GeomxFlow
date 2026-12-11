@@ -113,3 +113,7 @@ Jagadesan S, Guda C. GeomxFlow (2026). https://github.com/GudaLab/GeomxFlow
 Sankarasubramanian Jagadesan and Babu Guda, University of Nebraska Medical Center. Part of [Gudalab-Rtools](https://www.gudalab-rtools.net).
 
 Questions and bug reports: please open an issue in this repository.
+
+## License
+
+This project is licensed under the GPL-3.0 License - see the [LICENSE](LICENSE)
